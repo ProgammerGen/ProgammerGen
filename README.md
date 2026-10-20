@@ -1,90 +1,154 @@
-# Hi there 👋
-
+<!-- Animated banner -->
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=3000&pause=1000&color=61DAFB&center=true&vCenter=true&width=600&lines=Full+Stack+Engineer;JavaScript+%7C+Cloud+%7C+Python;Building+Scalable+Solutions" alt="Typing SVG" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:0f2027,50:203a43,100:61DAFB&text=Hi%2C%20I'm%20ProgammerGen&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=Full%20Stack%20Engineer%20%E2%80%A2%20Cloud%20%E2%80%A2%20Python&descSize=18&descAlignY=58&animation=fadeIn" alt="Banner" />
 </div>
 
-## Greetings
+<div align="center">
+  <a href="https://github.com/ProgammerGen">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=61DAFB&center=true&vCenter=true&width=650&lines=Full+Stack+Engineer+%F0%9F%9A%80;JavaScript+%7C+Cloud+%7C+Python;Building+Scalable+Solutions+%E2%98%81%EF%B8%8F;Let's+build+something+great+together!" alt="Typing SVG" />
+  </a>
+</div>
 
-🔭 I'm a Full Stack Engineer with extensive experience in JavaScript, Cloud Computing, and Python Development.
-
-🌱 My passion for innovation and learning drives me to constantly stay up-to-date with the latest advancements in technology. My expertise spans across JavaScript frameworks, cloud platforms, and Python development.
-
-👯 I am eagerly seeking collaboration opportunities to leverage my skills and contribute to cutting-edge projects in web development, cloud infrastructure, and data science.
-
-🚀 Drawing on my diverse experience, I possess comprehensive knowledge of the entire product development lifecycle, from inception to deployment on cloud platforms.
-
-💬 If you seek to engage in a dialogue regarding technical discussions, please feel free to reach out.
-
-## Languages and Tools:
-
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="50" height="50" style="margin: 10px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" width="50" height="50" style="margin: 10px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="50" height="50" style="margin: 10px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" width="50" height="50" style="margin: 10px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="Express" width="50" height="50" style="margin: 10px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" alt="Vue.js" width="50" height="50" style="margin: 10px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Next.js" width="50" height="50" style="margin: 10px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="50" height="50" style="margin: 10px;"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="50" height="50" style="margin: 10px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" alt="Google Cloud" width="50" height="50" style="margin: 10px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" alt="Azure" width="50" height="50" style="margin: 10px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" width="50" height="50" style="margin: 10px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" alt="Kubernetes" width="50" height="50" style="margin: 10px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="50" height="50" style="margin: 10px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="50" height="50" style="margin: 10px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" alt="Redis" width="50" height="50" style="margin: 10px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" alt="Firebase" width="50" height="50" style="margin: 10px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="50" height="50" style="margin: 10px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" width="50" height="50" style="margin: 10px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" alt="npm" width="50" height="50" style="margin: 10px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/webpack/webpack-original.svg" alt="Webpack" width="50" height="50" style="margin: 10px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" alt="Jest" width="50" height="50" style="margin: 10px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" width="50" height="50" style="margin: 10px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" width="50" height="50" style="margin: 10px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" alt="SASS" width="50" height="50" style="margin: 10px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy" width="50" height="50" style="margin: 10px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="Pandas" width="50" height="50" style="margin: 10px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow" width="50" height="50" style="margin: 10px;"/>
-</p>
+<br/>
 
 <div align="center">
-  
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ProgammerGen&theme=react-dark&hide_border=true&area=true&color=61DAFB&line=61DAFB&point=61DAFB)
+  <img src="https://komarev.com/ghpvc/?username=ProgammerGen&label=Profile%20Views&color=61DAFB&style=for-the-badge" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/ProgammerGen?label=Followers&style=for-the-badge&logo=github&color=61DAFB&labelColor=0f2027" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/ProgammerGen?label=Stars&style=for-the-badge&logo=starship&color=61DAFB&labelColor=0f2027" alt="Stars" />
+</div>
+
+<br/>
+
+## 👋 About Me
+
+<table>
+<tr>
+<td>
+
+🔭 &nbsp;**Full Stack Engineer** with extensive experience in **JavaScript**, **Cloud Computing** and **Python**.
+
+🌱 &nbsp;Driven by innovation and constant learning, I stay current with the latest in frameworks, cloud platforms and Python tooling.
+
+🚀 &nbsp;I own the **entire product lifecycle**, from idea to production deployment on the cloud.
+
+👯 &nbsp;Open to collaborating on **web development**, **cloud infrastructure** and **data science** projects.
+
+💬 &nbsp;Want to talk tech? **Reach out, I'd love to chat!**
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+## 🛠️ Languages & Tools
+
+<div align="center">
+
+**Languages & Frontend**
+
+<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,vue,nuxtjs,html,css,sass,tailwind&perline=10" alt="Frontend" />
+
+**Backend & Databases**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,python,django,flask,fastapi,graphql,mongodb,postgres,mysql,redis,sqlite&perline=13" alt="Backend" />
+
+**Cloud & DevOps**
+
+<img src="https://skillicons.dev/icons?i=aws,gcp,azure,docker,kubernetes,githubactions,jenkins,gitlab,firebase&perline=9" alt="Cloud" />
+
+**Tools & Testing**
+
+<img src="https://skillicons.dev/icons?i=git,github,npm,yarn,webpack,vite,babel,jest,tensorflow&perline=9" alt="Tools" />
+<br/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy" width="48" height="48" />&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="Pandas" width="48" height="48" />&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytest/pytest-original.svg" alt="Pytest" width="48" height="48" />
 
 </div>
 
-## Tech Stack Focus:
+<br/>
 
-### Frontend Development
-- **JavaScript/TypeScript**: Modern ES6+, TypeScript for type safety
-- **React Ecosystem**: React, Next.js, Redux, React Query
-- **Vue.js**: Vue 3, Vuex, Nuxt.js
-- **Styling**: CSS3, SASS, Tailwind CSS, Styled Components
+## 🧭 Tech Stack Focus
 
-### Backend Development
-- **Node.js**: Express.js, Fastify, NestJS
-- **Python**: Django, Flask, FastAPI
-- **API Development**: RESTful APIs, GraphQL, WebSockets
+<details open>
+<summary><b>🎨 Frontend Development</b></summary>
+<br/>
 
-### Cloud & DevOps
-- **AWS**: EC2, S3, Lambda, RDS, CloudFront, API Gateway
-- **Google Cloud Platform**: Compute Engine, Cloud Functions, BigQuery
-- **Azure**: App Services, Functions, Cosmos DB
-- **Containerization**: Docker, Kubernetes
-- **CI/CD**: GitHub Actions, Jenkins, GitLab CI
+| Area | Technologies |
+|------|--------------|
+| **Languages** | JavaScript (ES6+), TypeScript |
+| **React Ecosystem** | React, Next.js, Redux, React Query |
+| **Vue Ecosystem** | Vue 3, Vuex, Nuxt.js |
+| **Styling** | CSS3, SASS, Tailwind CSS, Styled Components |
 
-### Databases
-- **NoSQL**: MongoDB, Redis, DynamoDB
-- **SQL**: PostgreSQL, MySQL, SQLite
+</details>
 
-### Tools & Others
-- **Version Control**: Git, GitHub, GitLab
-- **Testing**: Jest, Mocha, Pytest
-- **Package Managers**: npm, yarn, pip, poetry
-- **Build Tools**: Webpack, Vite, Babel
+<details open>
+<summary><b>⚙️ Backend Development</b></summary>
+<br/>
 
----
+| Area | Technologies |
+|------|--------------|
+| **Node.js** | Express.js, Fastify, NestJS |
+| **Python** | Django, Flask, FastAPI |
+| **APIs** | REST, GraphQL, WebSockets |
 
+</details>
 
+<details open>
+<summary><b>☁️ Cloud & DevOps</b></summary>
+<br/>
+
+| Area | Technologies |
+|------|--------------|
+| **AWS** | EC2, S3, Lambda, RDS, CloudFront, API Gateway |
+| **GCP** | Compute Engine, Cloud Functions, BigQuery |
+| **Azure** | App Services, Functions, Cosmos DB |
+| **Containers** | Docker, Kubernetes |
+| **CI/CD** | GitHub Actions, Jenkins, GitLab CI |
+
+</details>
+
+<details open>
+<summary><b>🗄️ Databases</b></summary>
+<br/>
+
+| Type | Technologies |
+|------|--------------|
+| **NoSQL** | MongoDB, Redis, DynamoDB |
+| **SQL** | PostgreSQL, MySQL, SQLite |
+
+</details>
+
+<details open>
+<summary><b>🧰 Tools & Others</b></summary>
+<br/>
+
+| Area | Technologies |
+|------|--------------|
+| **Version Control** | Git, GitHub, GitLab |
+| **Testing** | Jest, Mocha, Pytest |
+| **Package Managers** | npm, yarn, pip, poetry |
+| **Build Tools** | Webpack, Vite, Babel |
+
+</details>
+
+<br/>
+
+## 🤝 Let's Connect
+
+<div align="center">
+  <a href="https://github.com/ProgammerGen"><img src="https://img.shields.io/badge/GitHub-ProgammerGen-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://linkedin.com/in/your-username"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://your-portfolio.com"><img src="https://img.shields.io/badge/Portfolio-Visit-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="Portfolio" /></a>
+</div>
+
+<br/>
+
+<div align="center">
+  <i>"First, solve the problem. Then, write the code."</i> ✨
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:61DAFB,50:203a43,100:0f2027&section=footer" alt="Footer" />
